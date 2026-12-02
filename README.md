@@ -129,3 +129,4 @@ crowd_safety_source/
 2. **Privacy Preservation**: The system operates purely on geometric bounding boxes and centroid tracking. No facial recognition, demographic classification, or personal identification is implemented or supported.
 3. **2D Coordinate Limitation**: Speed and distance calculations are expressed in pixel coordinates ($px/s$). Calibration and homography matrix computation are required to map pixel measurements to real-world metric units ($m/s$).
 
+## Live project Link = https://intelligent-crowd-safety-mijsucikm9fedyjjensxuq.streamlit.app/
